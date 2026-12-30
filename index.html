@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>rajacandy-glitch — Personal Portfolio</title>
+  <meta name="description" content="Personal portfolio and digital home of rajacandy-glitch — building thoughtful software, clean web experiences, and practical tools." />
+  <meta property="og:title" content="rajacandy-glitch — Personal Portfolio" />
+  <meta property="og:description" content="Thoughtful software, clean web experiences, and practical tools." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://rajacandy-glitch.github.io/" />
+  <meta name="theme-color" content="#FAF8F5" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23171614'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='18' fill='%23FAF8F5'%3ER%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" id="brand-link" aria-label="rajacandy-glitch home">
+        <span class="brand-mark" aria-hidden="true">R</span>
+        <span class="brand-name">rajacandy-glitch</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="#work" class="nav-link" id="nav-work">Work</a>
+        <a href="#about" class="nav-link" id="nav-about">About</a>
+        <a href="#focus" class="nav-link" id="nav-focus">Focus</a>
+        <a href="#contact" class="nav-link" id="nav-contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle light or dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#work" class="mobile-nav-link">Work</a>
+      <a href="#about" class="mobile-nav-link">About</a>
+      <a href="#focus" class="mobile-nav-link">Focus</a>
+      <a href="#contact" class="mobile-nav-link">Contact</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">rajacandy-glitch.github.io</p>
+          <h1 class="hero-title">
+            Building calm, <em>thoughtful</em> software for the web.
+          </h1>
+          <p class="hero-summary">
+            Welcome to my personal corner of the internet. I design, write, and ship practical digital experiences — focused on clarity, performance, and lasting craft.
+          </p>
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-primary" id="hero-cta-work">Explore work</a>
+            <a href="https://github.com/rajacandy-glitch" class="btn btn-secondary" id="hero-cta-github" target="_blank" rel="noopener noreferrer">
+              GitHub profile
+              <span aria-hidden="true">&nearr;</span>
+            </a>
+          </div>
+        </div>
+
+        <figure class="hero-media reveal reveal-delay">
+          <div class="image-frame">
+            <img src="assets/hero-studio.jpg" alt="Sunlit wooden desk with laptop, ceramic espresso cup, and linen notebook beside morning shadows" width="1200" height="900" />
+          </div>
+          <figcaption class="media-caption">
+            <span>Workspace &amp; notes</span>
+            <span class="mono">Est. 2026</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">01 / Selected Work</p>
+            <h2 class="section-title">Projects &amp; experiments</h2>
+          </div>
+          <p class="section-note">
+            Starter showcase — swap these entries in <code>index.html</code> as your repositories grow.
+          </p>
+        </div>
+
+        <div class="project-list">
+          <article class="project-card reveal">
+            <div class="project-media">
+              <img src="assets/project-web.jpg" alt="Overhead view of hand-drawn wireframes, brass ruler, and tablet layout sketches on pale limestone" loading="lazy" width="1200" height="800" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="mono">Web Architecture</span>
+                <span class="mono">Starter 01</span>
+              </div>
+              <h3 class="project-title">Minimal Web Systems</h3>
+              <p class="project-desc">
+                Clean, accessible static websites and front-end architectures crafted with semantic HTML, modern CSS, and zero unnecessary weight.
+              </p>
+              <a href="https://github.com/rajacandy-glitch" class="text-link" target="_blank" rel="noopener noreferrer" id="project-link-1">
+                View on GitHub <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal reveal-delay">
+            <div class="project-media">
+              <img src="assets/project-mobile.jpg" alt="Minimalist matte black smartphone resting on warm sandstone beside dried botanical stems" loading="lazy" width="1200" height="800" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="mono">Responsive UI</span>
+                <span class="mono">Starter 02</span>
+              </div>
+              <h3 class="project-title">Mobile-First Experiences</h3>
+              <p class="project-desc">
+                Interfaces shaped for small screens first — fast loading, thumb-friendly navigation, and balanced typography across every viewport.
+              </p>
+              <a href="https://github.com/rajacandy-glitch" class="text-link" target="_blank" rel="noopener noreferrer" id="project-link-2">
+                View on GitHub <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-media">
+              <img src="assets/project-design.jpg" alt="Cotton paper stationery samples and ceramic color swatches in warm ivory, sage, terracotta, and espresso" loading="lazy" width="1200" height="800" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="mono">Design Systems</span>
+                <span class="mono">Starter 03</span>
+              </div>
+              <h3 class="project-title">Tokens &amp; Visual Identity</h3>
+              <p class="project-desc">
+                Cohesive palettes, reusable component patterns, and expressive typographic scales that keep products consistent as they evolve.
+              </p>
+              <a href="https://github.com/rajacandy-glitch" class="text-link" target="_blank" rel="noopener noreferrer" id="project-link-3">
+                View on GitHub <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="about">
+      <div class="container about-grid">
+        <div class="reveal">
+          <p class="eyebrow">02 / About</p>
+          <h2 class="section-title">A quiet home for ideas, code, and works in progress.</h2>
+        </div>
+
+        <div class="about-copy reveal reveal-delay">
+          <p>
+            This site lives at <strong>rajacandy-glitch.github.io</strong> and is hosted directly from GitHub Pages. It is designed as a simple, durable foundation — easy to edit, quick to deploy, and free to run.
+          </p>
+          <p>
+            Whether documenting experiments, sharing open-source tools, or presenting finished projects, the goal is always the same: keep things clear, useful, and thoughtfully made.
+          </p>
+
+          <dl class="facts-grid">
+            <div>
+              <dt class="mono">Domain</dt>
+              <dd>rajacandy-glitch.github.io</dd>
+            </div>
+            <div>
+              <dt class="mono">Hosting</dt>
+              <dd>GitHub Pages (HTTPS)</dd>
+            </div>
+            <div>
+              <dt class="mono">Source</dt>
+              <dd><a href="https://github.com/rajacandy-glitch/rajacandy-glitch.github.io" target="_blank" rel="noopener noreferrer" class="inline-link">Open repository</a></dd>
+            </div>
+            <div>
+              <dt class="mono">Status</dt>
+              <dd>Live &amp; ready to customize</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="focus">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">03 / Focus</p>
+            <h2 class="section-title">What I care about</h2>
+          </div>
+        </div>
+
+        <div class="principles-grid">
+          <div class="principle reveal">
+            <span class="mono principle-num">01</span>
+            <h3>Clarity over noise</h3>
+            <p>Every layout, sentence, and interaction should serve a clear purpose without unnecessary clutter.</p>
+          </div>
+          <div class="principle reveal reveal-delay">
+            <span class="mono principle-num">02</span>
+            <h3>Speed &amp; resilience</h3>
+            <p>Lightweight HTML, CSS, and progressive JavaScript that load rapidly on any connection or device.</p>
+          </div>
+          <div class="principle reveal reveal-delay-2">
+            <span class="mono principle-num">03</span>
+            <h3>Continuous craft</h3>
+            <p>Shipping small improvements regularly, learning in the open, and keeping the codebase readable.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-inner reveal">
+        <div>
+          <p class="eyebrow">04 / Contact</p>
+          <h2 class="contact-title">Let&rsquo;s build something worthwhile.</h2>
+          <p class="contact-copy">
+            Find my latest repositories on GitHub, or copy the site URL below to share your new domain.
+          </p>
+        </div>
+
+        <div class="contact-actions">
+          <a href="https://github.com/rajacandy-glitch" class="btn btn-primary" id="contact-github-btn" target="_blank" rel="noopener noreferrer">
+            Follow on GitHub
+            <span aria-hidden="true">&nearr;</span>
+          </a>
+          <button type="button" class="btn btn-secondary" id="copy-url-btn">
+            Copy site URL
+          </button>
+        </div>
+        <p class="copy-feedback mono" id="copy-feedback" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> rajacandy-glitch</p>
+      <div class="footer-links">
+        <a href="https://github.com/rajacandy-glitch" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="#top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
